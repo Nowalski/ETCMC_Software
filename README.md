@@ -2,16 +2,16 @@
 
 Official ETCMC Node & Client Software  
 **Platforms:** Windows & Linux  
-**Latest Stable Release:** `3.0.6`  
+**Latest Stable Release:** `3.0.11`  
 
 🌐 Project Preview:  
 https://github.com/Nowalski/ETCMC_Software
 
 ---
 
-# 🚀 ETCMC 3.0.6
+# 🚀 ETCMC 3.0.11
 
-Version **3.0.6** introduces:
+Version **3.0.11** introduces:
 
 - ✅ Full official Linux support
 - ⚡ Improved startup reliability
@@ -212,9 +212,9 @@ You can monitor:
 
 ---
 
-# 🐧 Linux Installation (Fully Supported in 3.0.6)
+# 🐧 Linux Installation (Fully Supported in 3.0.11)
 
-Linux is officially supported starting from version **3.0.6**.
+Linux is officially supported starting from version **3.0.11**.
 
 ---
 

@@ -1,113 +1,202 @@
-# ETCMC Node & Client Software
+# ETCMC_Software
 
-Official ETCMCv2 client for **Windows** and **Linux**. It runs an Ethereum Classic node (core-geth) and lets you register your License NFT, track your ETCPOWv2 balance and claim rewards from a local web dashboard.
+Official ETCMC Node & Client Software
+**Platforms:** Windows & Linux
 
-**Latest release:** `3.0.12` · [All downloads](https://github.com/Nowalski/ETCMC_Software/releases/tag/Setup%2FWindows)
+**Latest Stable Release:** `3.0.12` (build *Ironpeak*)
 
-| | Download |
-|---|---|
-| Windows installer | [ETCMC.msi](https://github.com/Nowalski/ETCMC_Software/releases/download/Setup%2FWindows/ETCMC.msi) |
-| Linux installer | [etcmc_installer.sh](https://github.com/Nowalski/ETCMC_Software/releases/download/Setup%2FWindows/etcmc_installer.sh) |
-
-> Only download ETCMC from this GitHub release page. If your browser or antivirus warns about the file, choose **Keep** only when it came from here.
+📥 Downloads: [Latest release](https://github.com/Nowalski/ETCMC_Software/releases/tag/Setup%2FWindows)
 
 ---
 
-## What's new in 3.0.12
+# 🚀 What's New in 3.0.12
 
-- **More reliable blockchain connection:** uses the ETCMC-hosted RPC first, with several fallbacks. The License status no longer gets stuck on "Checking…".
-- **Port Status that tells the truth:** it shows whether your node is running and listening, how many peers reached you from the internet, and what to do if the port is closed.
-- **New Log File page:** colour-coded, with filters for errors and warnings, search, download, and one-click "Send to support".
-- **Faster Stop Node on Windows**, and the System Usage panel loads as soon as you open it.
-- **Friendlier Windows launcher:** clear Start / Stop / Open Dashboard / Check for Updates buttons, and it shows your dashboard address and installed version.
-- **Safer updates on Windows:** downloads first, installs in one step with automatic rollback, keeps your settings and blockchain data, and restarts the client for you.
-
----
-
-## Before you start
-
-- A valid **ETCMCv2 License NFT** in your wallet ([how to get one](https://status.etcmc-monitor.org/tutorials/howto-get-a-license-nft))
-- The wallet address that holds the License NFT
-- An email address for registration
-- At least **6 GB RAM** and a stable internet connection
-
-Each License NFT can run one node.
+- 🔐 **Safer local dashboard** – requests coming from other websites are refused, so a page you visit can't control your node or reset your login
+- 🚩 **Default-login warning** – a red banner reminds you while `admin` / `password` is still in use
+- 🎁 **Auto-claim** no longer double-submits when you click Claim during an automatic claim
+- 🖥️ **System Usage panel** loads right away when turned on (no more "Fetching..." until reload)
+- 🔌 **Honest port check** – tests the port your node actually runs on and confirms "open" from real inbound peers; shows "not running" / "test unavailable" instead of a plain "No"
+- 📜 **New log page** – themed log viewer with level filters, search, error/warning counts and a raw download button
+- 🔐 **License badge** retries instead of getting stuck on "Checking..."
+- 🌐 **More reliable RPC** – `rpc.etcmc.xyz` first, with several fallback endpoints
+- ⏹️ **Stop Node on Windows** responds immediately and shows a "Stopping your node" spinner
+- 🪟 **Windows launcher** – clearer wording, shows the installed version, downloads updates *before* stopping the node and restarts it afterwards, fixes a start-error dialog crash
+- 🔄 **Safer Windows updates** – staged install with automatic rollback, proper version comparison, no more copying the chain database to `%TEMP%`
 
 ---
 
-## Windows
+# 📘 Running a Node on ETCMCv2 (Windows)
 
-### Install
-1. Download and run [ETCMC.msi](https://github.com/Nowalski/ETCMC_Software/releases/download/Setup%2FWindows/ETCMC.msi).
-2. Finish the setup wizard.
+This tutorial explains how to:
 
-### Start
-1. Right-click the **ETCMC** desktop shortcut and choose **Run as administrator**.
-2. Click **Start** in the ETCMCv2 Client window. It takes 10 to 30 seconds.
-3. Your dashboard opens in the browser at `http://127.0.0.1:5001`. If it doesn't, click **Open Dashboard**.
+- Install the Windows client
+- Start it as Administrator
+- Log in to the local dashboard
+- Register your node with a License NFT
+- Start your node
 
-You can close the launcher window. The client keeps running until you click **Stop**.
+## ⚠️ Before You Start
 
-### Update
-Click **Check for Updates** in the launcher. Your registration, settings and blockchain data are kept.
+You **must own a valid License NFT** before registering a node.
 
-**Supported:** Windows 10, Windows 11 and Windows Server 2016 or newer. Modified Windows builds (TinyOS and similar) are not supported.
+License tutorial:
+https://status.etcmc-monitor.org/tutorials/howto-get-a-license-nft
+
+## 📑 Table of Contents
+
+1. Requirements & Download
+2. Install the Windows Software
+3. Start the ETCMC Client as Administrator
+4. Log in to the Local Dashboard
+5. Open Registration (Manual Input)
+6. Select License NFT & Register Node
+7. Start the Node
 
 ---
 
-## Linux
+## 1️⃣ Requirements & Download
 
-### Install
+**Required first**
+
+- Windows PC
+- Valid ETCMCv2 License NFT
+- Wallet address holding the License NFT
+- Email address for registration
+
+**Windows installer (.msi)**
+
+https://github.com/Nowalski/ETCMC_Software/releases/download/Setup%2FWindows/ETCMC.msi
+
+> ⚠️ If your browser or antivirus blocks the file, allow/keep it manually — but only if it was downloaded from this official GitHub release.
+
+## 2️⃣ Install the Windows Software
+
+1. Run `ETCMC.msi`
+2. Complete the installation wizard
+3. Finish setup
+
+## 3️⃣ Start the ETCMC Client as Administrator
+
+> ⚠️ This step is required.
+
+1. Right-click the ETCMC desktop shortcut
+2. Select **Run as Administrator**
+3. When the client opens, click **Start**
+
+You should see a success popup such as:
+
+```
+The script has been started on port 5001.
+```
+
+(Default port: **5001**). Click **OK** to continue.
+
+## 4️⃣ Log in to the Local Dashboard
+
+Your browser should open automatically. If it does not, open the local address shown in the client.
+
+**Default login**
+
+| Username | Password |
+|----------|----------|
+| `admin`  | `password` |
+
+> ⚠️ Change these credentials after your first login.
+
+## 5️⃣ Open Registration (Manual Input)
+
+1. Scroll down in the dashboard
+2. Click **Open Registration**
+3. In the Register Node dialog choose **Manual Input** (or **Connect MetaMask** for automatic entry)
+
+## 6️⃣ Select License NFT & Register Node
+
+1. Paste the wallet address that holds your License NFT
+2. The client detects the License NFTs in that wallet and shows the unused ones
+3. Select an unused License NFT, enter your email address and click **Register Node**
+
+> ⚠️ Make sure the License NFT is **not already used by another node**.
+
+## 7️⃣ Start the Node
+
+1. Return to the dashboard
+2. Click **Start Node**
+
+You can now monitor node status, balance progress, sync state and network connectivity.
+
+---
+
+# 🐧 Linux Installation
+
+Linux is officially supported.
+
+## One-Line Installer
+
 ```bash
 bash <(wget -qO- https://github.com/Nowalski/ETCMC_Software/releases/download/Setup%2FWindows/etcmc_installer.sh)
 ```
-The installer downloads the latest build, installs what it needs, and sets ETCMC up as a service with automatic updates.
 
-To update manually, or to repair an install, run the same command again and choose **Update**.
+This script downloads the latest Linux build, installs dependencies, configures the environment and starts the ETCMC client.
 
-**Supported:** Ubuntu 20.04 or newer, Debian 11 or newer, and most modern Debian-based systems.
+## Supported Distributions
 
----
+- Ubuntu 20.04+
+- Debian 11+
+- Most modern Debian-based systems
 
-## Register and run your node
+## Linux Requirements
 
-1. Open the dashboard (`http://127.0.0.1:5001`) and log in:
-   - Username: `admin`
-   - Password: `password`
+- Minimum 6 GB RAM
+- Stable internet connection
+- Required ports open
+- Basic terminal knowledge recommended
 
-   **Change this password right after your first login.**
-2. Scroll down and click **Open Registration**.
-3. Choose **Connect MetaMask**, or **Manual Input** and paste the wallet address that holds your License NFT.
-4. Pick an unused License NFT, enter your email, and click **Register Node**.
-5. Click **Start Node**.
-
-From the dashboard you can follow your node status, sync, balance and claims.
+Default dashboard port: **5001**
 
 ---
 
-## Open your node port (recommended)
+# 🧩 System Compatibility
 
-Your node syncs without an open port, but opening it lets other nodes connect to you.
+**Windows:** Windows 7, 10, 11 and Windows Server.
+❌ Modified Windows builds (TinyOS etc.) are not supported.
 
-- Default P2P port: **30303** (you can change it in the dashboard settings)
-- In your router, forward that port to this computer, for both **TCP and UDP**
-- Allow the same port in your firewall
-- Use **Check Port Status** in the dashboard to confirm
-
-Some providers (mobile internet, Starlink, CGNAT) block incoming connections. Ask your provider if you have a public IP.
+**Linux:** Ubuntu / Debian based systems (see above).
 
 ---
 
-## Need help?
+# 🆕 Changelog
 
-Open the dashboard and go to **View Log File**. Then click **Send to support**, or download the log and attach it to your message.
+## 3.0.12 – Ironpeak
+
+See [What's New in 3.0.12](#-whats-new-in-3012).
+
+## 3.0.11
+
+- Full official Linux support
+- Improved startup reliability and reconnection handling
+- Improved NFT validation and license verification
+- Web dashboard stability and performance improvements
+
+## 3.0.0 – Major Release
+
+- Official Linux support
+- Improved node startup reliability and license validation
+- Enhanced network stability and faster balance sync
+- Web interface improvements and internal code cleanup
 
 ---
 
-## Changelog
+# 📌 Notes
 
-**3.0.12**: RPC fallbacks and License status fix, honest Port Status, new Log File page, faster Stop Node on Windows, friendlier launcher, safer Windows updates.
+- Always use the latest stable release
+- Make sure your ports are configured correctly
+- License NFT ownership is verified automatically
+- Earnings require a valid, active license
 
-**3.0.11**: Crash-safe, self-repairing Linux updates, plus stability and license-validation improvements.
+---
 
-**3.0.0**: Major release with official Linux support, more reliable node startup, improved license validation, faster balance sync and a refreshed web interface.
+# 📄 Official Downloads
+
+- Windows installer: https://github.com/Nowalski/ETCMC_Software/releases/download/Setup%2FWindows/ETCMC.msi
+- Linux installer script: https://github.com/Nowalski/ETCMC_Software/releases/download/Setup%2FWindows/etcmc_installer.sh
+- All files: https://github.com/Nowalski/ETCMC_Software/releases

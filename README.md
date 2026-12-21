@@ -19,7 +19,7 @@ Official ETCMC Node & Client Software
 - 📱 **Phones and small screens** – no more sideways scrolling
 - 🔑 **Login, statistics, log, claim and API pages** share the same look in all three themes
 - 📚 **API page** – corrected documentation, search and copy buttons
-- 🪟 **Windows launcher and updater** – compact window with one main action at a time, a clickable dashboard address and sharp text on high-DPI screens
+- 🪟 **Windows launcher and updater** – compact window with one main action at a time, a clickable dashboard address and sharp text on high-DPI screens (included in `ETCMC.msi`; an in-app update keeps your current launcher)
 - 🐞 **Fixes** – copy buttons work over a LAN address, the bug report shows its success message, unregistered nodes get the right instructions, and registration details are no longer written to the browser console
 
 ---
@@ -139,8 +139,8 @@ This script downloads the latest Linux build, installs dependencies, configures 
 
 ## Supported Distributions
 
-- Ubuntu 20.04+
-- Debian 11+
+- Ubuntu 22.04+
+- Debian 12+
 - Most modern Debian-based systems
 
 ## Linux Requirements

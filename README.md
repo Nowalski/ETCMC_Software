@@ -3,25 +3,24 @@
 Official ETCMC Node & Client Software
 **Platforms:** Windows & Linux
 
-**Latest Stable Release:** `3.0.12` (build *Ironpeak*)
+**Latest Stable Release:** `3.0.13` (build *Dawnforge*)
 
 📥 Downloads: [Latest release](https://github.com/Nowalski/ETCMC_Software/releases/tag/Setup%2FWindows)
 
 ---
 
-# 🚀 What's New in 3.0.12
+# 🚀 What's New in 3.0.13
 
-- 🔐 **Safer local dashboard** – requests coming from other websites are refused, so a page you visit can't control your node or reset your login
-- 🚩 **Default-login warning** – a red banner reminds you while `admin` / `password` is still in use
-- 🎁 **Auto-claim** no longer double-submits when you click Claim during an automatic claim
-- 🖥️ **System Usage panel** loads right away when turned on (no more "Fetching..." until reload)
-- 🔌 **Honest port check** – tests the port your node actually runs on and confirms "open" from real inbound peers; shows "not running" / "test unavailable" instead of a plain "No"
-- 📜 **New log page** – themed log viewer with level filters, search, error/warning counts and a raw download button
-- 🔐 **License badge** retries instead of getting stuck on "Checking..."
-- 🌐 **More reliable RPC** – `rpc.etcmc.xyz` first, with several fallback endpoints
-- ⏹️ **Stop Node on Windows** responds immediately and shows a "Stopping your node" spinner
-- 🪟 **Windows launcher** – clearer wording, shows the installed version, downloads updates *before* stopping the node and restarts it afterwards, fixes a start-error dialog crash
-- 🔄 **Safer Windows updates** – staged install with automatic rollback, proper version comparison, no more copying the chain database to `%TEMP%`
+- 🎨 **New dashboard design** – node state with Start and Stop at the top, balance with progress toward the claim target, clearer buttons and grouped settings
+- 💻 **Better console** – coloured lines, warning/error filter, pause, copy and jump to latest
+- ⏯️ **Start and Stop follow your node** – only the button that makes sense is clickable, and a crashed Geth is shown as stopped much sooner
+- 📡 **Connection warning** – the dashboard tells you when the client stops answering and clears the message when it is back
+- 📌 **Live status** is docked in the page, can still be dragged, and a pin button puts it back
+- 📱 **Phones and small screens** – no more sideways scrolling
+- 🔑 **Login, statistics, log, claim and API pages** share the same look in all three themes
+- 📚 **API page** – corrected documentation, search and copy buttons
+- 🪟 **Windows launcher and updater** – compact window with one main action at a time, a clickable dashboard address and sharp text on high-DPI screens
+- 🐞 **Fixes** – copy buttons work over a LAN address, the bug report shows its success message, unregistered nodes get the right instructions, and registration details are no longer written to the browser console
 
 ---
 
@@ -166,9 +165,23 @@ Default dashboard port: **5001**
 
 # 🆕 Changelog
 
+## 3.0.13 – Dawnforge
+
+See [What's New in 3.0.13](#-whats-new-in-3013).
+
 ## 3.0.12 – Ironpeak
 
-See [What's New in 3.0.12](#-whats-new-in-3012).
+- 🔐 **Safer local dashboard** – requests coming from other websites are refused, so a page you visit can't control your node or reset your login
+- 🚩 **Default-login warning** – a red banner reminds you while `admin` / `password` is still in use
+- 🎁 **Auto-claim** no longer double-submits when you click Claim during an automatic claim
+- 🖥️ **System Usage panel** loads right away when turned on (no more "Fetching..." until reload)
+- 🔌 **Honest port check** – tests the port your node actually runs on and confirms "open" from real inbound peers; shows "not running" / "test unavailable" instead of a plain "No"
+- 📜 **New log page** – themed log viewer with level filters, search, error/warning counts and a raw download button
+- 🔐 **License badge** retries instead of getting stuck on "Checking..."
+- 🌐 **More reliable RPC** – `rpc.etcmc.xyz` first, with several fallback endpoints
+- ⏹️ **Stop Node on Windows** responds immediately and shows a "Stopping your node" spinner
+- 🪟 **Windows launcher** – clearer wording, shows the installed version, downloads updates *before* stopping the node and restarts it afterwards, fixes a start-error dialog crash
+- 🔄 **Safer Windows updates** – staged install with automatic rollback, proper version comparison, no more copying the chain database to `%TEMP%`
 
 ## 3.0.11
 
